@@ -1,6 +1,6 @@
 # Tactile-Informed Whole-Body Box Transport with the Unitree G1
 
-ECE 398, KIMLAB. Alex Yu (alexy5) and team.
+ECE 398, KIMLAB. Alex Yu (alexy5), Zhenyu Jin, and Anushka Srivastava.
 
 A MuJoCo simulation in which a Unitree G1 humanoid holds a box against its
 chest with both arms, walks forward, and reports contact force from six
